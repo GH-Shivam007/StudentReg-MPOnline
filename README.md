@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 # Student Registration Web App
 
